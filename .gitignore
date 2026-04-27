@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+.env
+
+.streamlit/secrets.toml
+
+.sixth/
+updated_resume*.docx
+template.pdf
+
+.DS_Store
+Thumbs.db
